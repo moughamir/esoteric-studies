@@ -464,7 +464,7 @@ function viewProgress(el){
 function viewSettings(el){
   el.innerHTML = `
   <div class="page-head"><h1 class="pt">${esc(t("settings"))}</h1>
-    <p class="page-sub">${esc(t("settingsIntro"))}</p></div>
+  <p class="page-sub">${esc(t("settingsIntro"))}</p></div>
   <div class="grid g2">
     <div class="card card-p">
       <div class="toc-title">◐ ${esc(t("theme"))}</div>
