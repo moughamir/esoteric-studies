@@ -23,7 +23,6 @@ function tbl(h,r,cls){return '<table>'+h.map(x=>'<th>'+x+'</th>').join('')+r.map
 function quote(t,s){return '<blockquote>'+t+'<span class="bq-src">— '+s+'</span></blockquote>'}
 function term(t,id){return '<a class="term">'+t+'</a>'}
 function tag_ep(l){return '<span class="ep-tag ep-'+l+'">'+l+'</span>'}
-function t(){return ''} function ul(){return ''} function li(){return ''}
 `;
 
 function vmLoad(code){
