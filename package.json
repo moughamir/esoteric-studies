@@ -1,0 +1,17 @@
+{
+  "name": "esoteric-studies",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Personal interdisciplinary learning platform, research lab & celestial observatory — single-file offline web app (EN/AR, RTL).",
+  "scripts": {
+    "build": "node scripts/assemble-webapp.js",
+    "test": "node scripts/test-webapp.js && node scripts/test-vault.js && node scripts/integrity-check.js",
+    "test:app": "node scripts/test-webapp.js",
+    "test:vault": "node scripts/test-vault.js",
+    "check": "node scripts/integrity-check.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "UNLICENSED"
+}
