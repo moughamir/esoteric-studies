@@ -12,7 +12,7 @@ function fmParse(text){
 function yamlScalar(s){
   s = s.trim();
   if (!s) return "";
-  if (/^".*"$/.test(s) || /^'.*' $/.test(s)) return s.slice(1,-1);
+  if (/^".*"$/.test(s) || /^'.*'$/.test(s)) return s.slice(1,-1);
   if (s === "true") return true;
   if (s === "false") return false;
   if (s === "null" || s === "~") return null;
@@ -120,7 +120,7 @@ function parseWikilinks(text){
 }
 function inlineTags(text){
   const out = new Set(); let m;
-  const re = /(^|\s)#([A-Za-z][\w/-]*)/g;
+  const re = /(^|\s)#([A-Za-z][\w\/-]*)/g;
   while ((m = re.exec(text)) !== null) out.add(m[2]);
   return [...out];
 }
