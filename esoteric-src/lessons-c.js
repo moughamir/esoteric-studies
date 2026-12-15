@@ -153,7 +153,7 @@ ${p(`The practical core of Month 5's deliverable — a sustainable personal prac
 {{PG:practice}}
 ${h2("boundary","What the path excludes")}
 ${p(`Keep the boundary statement from the roadmap visible in your journal: no Jinn invocation, no talismans, no rituals promising powers, no treating dreams as proof of hidden messages. The classical scholars you are reading — al-Qushayri, al-Ghazali, al-Muhasibi — are emphatically <em>not</em> teaching occult technique; they are teaching heart-quality within worship. Reading them for 'secrets' misreads the entire genre. When you meet letter-mysticism and talisman literature in Month 6, you will read it as a historian with this chapter's contrast already in place.`)}
-{{QUIZ}
+{{QUIZ}}
 `};
 
 // ---- master chapter list ----
