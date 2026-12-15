@@ -51,7 +51,7 @@ function viewMyLearning(el){
         <div class="row">
           <span class="small muted">${nfmt(chs.filter(c=>STORE.progress[c.id]).length)}/${nfmt(chs.length)} ${t("lessons")}</span>
           <span class="spacer"></span>
-          ${nextCh?`<a class="btn sm" href="#/chapter/${nextCh}">▶ ${esc(t("continue"))}</a>`:`<span class="tag teal">✓ ${esc(t("completed"))}</span>`}
+          ${nextCh?`<a class="btn sm" href="#/chapter/${nextCh.id}">▶ ${esc(t("continue"))}</a>`:`<span class="tag teal">✓ ${esc(t("completed"))}</span>`}
         </div>
       </div>`;
     }).join("") : `<div class="empty" style="grid-column:1/-1"><span class="e-ico">◈</span>

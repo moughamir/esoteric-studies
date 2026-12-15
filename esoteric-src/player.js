@@ -403,10 +403,10 @@ function mountTokens(scope, ch){
         const parent = node.parentElement;
         let html = parent.innerHTML;
         Object.keys(ch.playgrounds).forEach(k=>{
-          html = html.replace(new RegExp(`\\{\\{PG:${k}\\}`,"g"), `<div data-pg="${k}"></div>`);
+          html = html.replace(new RegExp(`\\{\\{PG:${k}\\}\\}`,"g"), `<div data-pg="${k}"></div>`);
         });
         Object.keys(ch.diffs).forEach(k=>{
-          html = html.replace(new RegExp(`\\{\\{DIFF:${k}\\}`,"g"), `<div data-diff="${k}"></div>`);
+          html = html.replace(new RegExp(`\\{\\{DIFF:${k}\\}\\}`,"g"), `<div data-diff="${k}"></div>`);
         });
         html = html.replace(/\{\{QUIZ\}\}/g, `<div data-quizmount></div>`);
         parent.innerHTML = html;
@@ -427,11 +427,11 @@ function mountTokens(scope, ch){
         let html = parent.innerHTML;
         let changed = false;
         Object.keys(ch.playgrounds).forEach(k=>{
-          const re = new RegExp(`\\{\\{PG:${k}\\}`,"g");
+          const re = new RegExp(`\\{\\{PG:${k}\\}\\}`,"g");
           if (re.test(html)){ html = html.replace(re, `<div data-pg="${k}"></div>`); changed = true; }
         });
         Object.keys(ch.diffs).forEach(k=>{
-          const re = new RegExp(`\\{\\{DIFF:${k}\\}`,"g");
+          const re = new RegExp(`\\{\\{DIFF:${k}\\}\\}`,"g");
           if (re.test(html)){ html = html.replace(re, `<div data-diff="${k}"></div>`); changed = true; }
         });
         if (/\{\{QUIZ\}\}/.test(html)){ html = html.replace(/\{\{QUIZ\}\}/g, `<div data-quizmount></div>`); changed = true; }
