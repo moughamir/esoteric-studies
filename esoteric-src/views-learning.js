@@ -159,7 +159,7 @@ function viewLibrary(el, params){
         <a class="btn sm" href="#/series/${s.id}">${t("open")} →</a>
       </div>
     </div>`;
-  }).join("")}</div>` : `<div class="empty"><span class="e-ico">⌕</span>${esc(t("noResults"))}</div>`}
+  }).join("")}</div>` : `<div class="empty"><span class="e-ico">⌕</span>${esc(t("noResults"))}</div>`}`;
   $("#lib-q").addEventListener("input", e=>{
     el.__q = e.target.value;
     const v = e.target.value; const pos = e.target.selectionStart;
