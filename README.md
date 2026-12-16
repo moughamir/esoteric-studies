@@ -5,11 +5,12 @@ A personal interdisciplinary study platform: a **single-file, offline, serverles
 - One HTML file (~460 KB), no server, no install, works offline in any modern browser
 - English + Arabic with full RTL support, light/dim themes, Ctrl+K search
 - Designed to **complement an Obsidian + OpenKnowledge vault, not replace it**: the vault stays the canonical home for notes, research and journaling; the app adds structured curricula, progress tracking, assessment and analysis
+- Long-term architecture authority: `../esoteric-studies-platform/docs/architecture/ESOTERIC-STUDIES-OS.md` (this app remains the offline prototype and the only home of the Observatory/Calendar-Lab engines until their port is unfrozen) — see `docs/architecture/` in that repo, ADR-001/§4
 
 ## Quick start
 
 | Goal | How |
-|---|---|
+| --- | --- |
 | Run the app locally | `npm run build` → open `dist/index.html` (Node ≥ 18, zero dependencies) |
 | Run the tests | `npm test` — 19 app checks + 65 vault-integration checks + data-integrity sweep |
 | Publish as a site | Enable GitHub Pages once (see [below](#github-pages-optional)); the included workflow then builds and deploys on every push to `main` |
@@ -17,18 +18,23 @@ A personal interdisciplinary study platform: a **single-file, offline, serverles
 ## Modules
 
 ### M0–M1 · Learning core
+
 6 domains, 11 series, 12-month roadmap, full lesson player: Arabic verses with labelled Tafsir paraphrases, epistemic tags on every claim, progress, bookmarks, quizzes, discussions, playgrounds.
 
 ### M2 · Vault integration
+
 Live Obsidian/OpenKnowledge connection: vault conventions detected, idempotent study notes and tasks (never duplicates, never rewrites your frontmatter), honest MCP probe — no invented APIs, no silent writes.
 
 ### M3 · Observatory (`#/observatory`)
+
 Sun/moon events (SunCalc), prayer times + qibla (adhan.js — 8 calculation methods including a documented Morocco 19°/17° authority profile), historical planetary hours (unequal seasonal hours, Chaldean order), crescent-visibility estimate (labelled heuristic), Abjad + gematria calculators, calendar comparison. Every computed value carries a method card.
 
 ### M4 · Calendar Lab (`#/callab`)
+
 al-Khuza'i's «التقويم الإلهي الهجري» treated as a falsifiable research hypothesis: 22-chapter table of contents with printed page references from the book's own contents, an 18-item evidence registry with research statuses and notes, a configurable model (intercalation pattern, epoch) with computed cycle properties, dated test-event comparison across 6 calendar models (Gregorian, Julian, tabular Hijri, Umm al-Qura, independent Hebrew, al-Khuza'i), and Markdown export to the vault. The book's "124+ evidences" figure is flagged as the author's claim, not an established count.
 
 ### M5–M6 · Study tools
+
 Flashcards (SM-2 scheduling), assessments, analytics, vault export.
 
 ## Cognitive transparency
@@ -43,7 +49,7 @@ Standing rules: historical esoteric claims are never presented as Islamic doctri
 
 Zero npm dependencies, no bundler, no server. The "build" is a Node script that splices plain script modules and vendored library builds into one HTML template:
 
-```
+```shell
 esoteric-src/    V1 core (vanilla JS): curriculum data, lessons, player, views,
                  vault bridge, shell, styles — placeholder-marked template + modules
 web-src/         Observatory + Calendar Lab engines and views (Preact + htm)
